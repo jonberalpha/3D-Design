@@ -1,0 +1,14 @@
+Edit STL:
+Import STL
+Part > Create Shape from Mesh > 0.01
+Part > Convert to solid
+Part > Create a Copy > Refine Shape
+
+Split into objects:
+Draw Skizze
+Extrude
+Select the body and Extrude plane and then Part > Split > Slice apart
+
+Extrude Faces:
+Draft > Select Faces and click on Facebuilder
+Part > Extrude > XYZ Richtung angeben (da aus mesh nicht 100% nominal)
